@@ -17,7 +17,7 @@
   --font:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo',sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
-@page{size:A4; margin:15mm 0 12mm 0; background:#070810}
+@page{size:A4; margin:11mm 0 10mm 0; background:#070810}
 html,body{font-family:var(--font); color:var(--g900); word-break:keep-all; overflow-wrap:break-word;
   -webkit-font-smoothing:antialiased; letter-spacing:-.01em; -webkit-print-color-adjust:exact; print-color-adjust:exact;}
 a{color:inherit; text-decoration:none;}
@@ -130,16 +130,18 @@ body::before{content:""; position:fixed; inset:0; z-index:0; pointer-events:none
 @media print{
   .ubar{display:none} body::before{display:none}
   html,body{background:#070810}
-  .paper{box-shadow:none;margin:0;max-width:none;border-radius:0;padding:2mm 11mm;font-size:10px;background:#070810}
-  .sec{margin-top:15px}
+  .paper{box-shadow:none;margin:0;max-width:none;border-radius:0;padding:2mm 11mm;font-size:9.5px;background:#070810}
+  .sec{margin-top:11px}
   section.sec{break-inside:avoid;page-break-inside:avoid}
   .sec.pb,.pj{break-inside:auto;page-break-inside:auto}
   .pj{break-inside:avoid;page-break-inside:avoid}
-  .grp li,.duty span,tr,.summary{break-inside:avoid;page-break-inside:avoid}
+  .grp li,.duty span,tr,.summary,.cover{break-inside:avoid;page-break-inside:avoid}
   .sec-h,.pj-head,.grp-h{break-after:avoid;page-break-after:avoid}
-  .pj{margin-top:9px} .grp{margin-top:9px} .pj-body{padding:12px 18px 14px}
+  .pj{margin-top:7px} .grp{margin-top:7px} .pj-body{padding:10px 18px 12px}
   .r-quote{margin-top:12px;padding-top:11px;font-size:13px;break-before:avoid;page-break-before:avoid}
-  .r-sign{margin-top:8px}
+  .r-sign{margin-top:8px;break-before:avoid;page-break-before:avoid}
+  .cover{padding:13px 18px}
+  .cover p{line-height:1.66;margin-top:8px}
   *,*::before,*::after{box-shadow:none !important;text-shadow:none !important;-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
 }
 .cover{background:var(--g50);border:1px solid rgba(79,155,255,.18);border-radius:16px;padding:28px 30px}
